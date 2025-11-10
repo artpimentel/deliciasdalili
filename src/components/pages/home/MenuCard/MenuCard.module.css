@@ -1,0 +1,102 @@
+.menuCard {
+  background: #fff;
+
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+.layout {
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+/* === Aside === */
+
+.options {
+  flex: 20%;
+
+  box-shadow: var(--shadow-md);
+
+  z-index: 1;
+
+  display: flex;
+  flex-flow: column nowrap;
+}
+
+.options button {
+  background: var(--bright-color);
+  flex: 1;
+  padding: 16px;
+  overflow: visible;
+
+  text-align: left;
+
+  transition: var(--transition-normal);
+}
+
+.options button:hover {
+  background: #fff;
+  box-shadow: var(--shadow-sm);
+  z-index: 1;
+}
+
+.active {
+  background: var(--primary-color) !important;
+}
+
+/* === Content === */
+
+.content {
+  flex: 80%;
+  aspect-ratio: 4 / 3;
+
+  position: relative;
+}
+
+.image {
+  height: 100%;
+  width: 100%;
+
+  object-fit: cover;
+  object-position: center;
+}
+
+/* === Info === */
+
+.info {
+  background: var(--bright-complementary-color);
+  backdrop-filter: blur(8px);
+  width: 100%;
+  padding: 8px;
+
+  position: absolute;
+  bottom: 0;
+
+  box-shadow: var(--shadow-md);
+}
+
+.flavorsList {
+  padding: 8px;
+
+  display: flex;
+  flex-flow: row wrap;
+  gap: var(--space-sm);
+}
+
+.flavorsItem {
+  background: var(--bright-color);
+  padding: 8px;
+  cursor: default;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-sm);
+
+  transition: var(--transition-normal);
+
+  font-size: var(--font-sm);
+}
+
+.flavorsItem:hover {
+  background: #fff;
+  box-shadow: var(--shadow-md);
+}

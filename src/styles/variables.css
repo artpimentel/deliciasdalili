@@ -3,6 +3,7 @@
 
   --dark-color: #353535;
   --bright-color: #f5f5f5;
+  --bright-complementary-color: rgba(245, 245, 245, 0.75);
 
   --primary-color: #fdbd3c;
   --secundary-color: #fcac2b;
@@ -34,4 +35,11 @@
   --space-sm: 8px;
   --space-md: 16px;
   --space-lg: 24px;
+
+  /* === Transitions === */
+
+  --transition-fast: all 0.1s ease;
+  --transition-normal: all 0.25s ease;
+  --transition-slow: all 0.5s ease;
+  --transition-veryslow: all 1s ease;
 }

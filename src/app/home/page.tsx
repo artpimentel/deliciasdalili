@@ -1,6 +1,7 @@
 import styles from "./page.module.css";
 
 import Image from "next/image";
+import Menu from "@/components/pages/home/MenuCard/MenuCard";
 
 export default function HomePage() {
   return (
@@ -17,7 +18,9 @@ export default function HomePage() {
       </section>
       <div className={styles.layout}>
         <section className={styles.section}></section>
-        <section className={styles.section}></section>
+        <section className={styles.section}>
+          <Menu />
+        </section>
       </div>
     </main>
   );
